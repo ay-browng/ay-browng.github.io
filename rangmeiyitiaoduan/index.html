@@ -1,0 +1,791 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>短视频_短视频拍摄剪辑运营_短视频内容营销服务</title>
+<meta name="description" content="短视频内容创作与品牌服务：短视频拍摄、剪辑、脚本策划、账号运营与短视频营销，帮助品牌用短视频稳定获客。">
+<meta name="keywords" content="短视频,短视频拍摄,短视频剪辑,短视频运营,短视频营销">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="短视频_短视频拍摄剪辑运营_短视频内容营销服务">
+<meta property="og:description" content="短视频内容创作与品牌服务：短视频拍摄、剪辑、脚本策划、账号运营与短视频营销，帮助品牌用短视频稳定获客。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#3657d6;
+  --brand-dark:#1f338f;
+  --brand-soft:#eef1ff;
+  --accent:#f26b3a;
+  --ink:#161a24;
+  --ink-2:#454b5c;
+  --line:#dfe3ef;
+  --bg:#f7f8fd;
+  --card:#ffffff;
+  --radius:18px;
+  --shadow:0 14px 40px rgba(22,26,36,.09);
+  --max:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,Segoe UI,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer}
+.container{width:min(var(--max),92vw);margin-inline:auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:1rem;top:1rem}
+/* 头部 */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.93);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.85rem 0}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.28rem;letter-spacing:.02em;color:var(--brand-dark)}
+.logo-mark{
+  width:2.3rem;height:2.3rem;border-radius:.75rem;
+  background:linear-gradient(135deg,var(--brand),#7a8bff);
+  display:grid;place-items:center;color:#fff;font-size:.95rem;font-weight:800;flex:none;
+}
+.nav-toggle{
+  display:none;border:1px solid var(--line);background:#fff;border-radius:.7rem;
+  padding:.45rem .7rem;color:var(--ink-2);
+}
+.nav{display:flex;align-items:center;gap:.15rem}
+.nav a{
+  padding:.5rem .8rem;border-radius:.6rem;font-size:.94rem;color:var(--ink-2);
+  transition:background .2s,color .2s;
+}
+.nav a:hover,.nav a:focus-visible{background:var(--brand-soft);color:var(--brand-dark)}
+.nav a:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+.header-cta{
+  background:var(--brand);color:#fff;padding:.55rem 1.1rem;border-radius:.7rem;font-size:.92rem;font-weight:600;
+  box-shadow:0 8px 20px rgba(54,87,214,.28);transition:transform .2s,background .2s;
+}
+.header-cta:hover{background:var(--brand-dark);transform:translateY(-2px)}
+/* 主视觉 */
+.hero{position:relative;overflow:hidden;padding:4.5rem 0 4rem;background:linear-gradient(150deg,#eef1ff 0%,#f7f8fd 55%,#ffffff 100%)}
+.hero::after{
+  content:"";position:absolute;width:34rem;height:34rem;border-radius:50%;
+  background:radial-gradient(circle,rgba(54,87,214,.16),transparent 68%);
+  right:-10rem;top:-12rem;pointer-events:none;
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:3rem;align-items:center;position:relative;z-index:1}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;font-size:.82rem;font-weight:700;
+  color:var(--brand-dark);background:#fff;border:1px solid var(--line);
+  padding:.35rem .8rem;border-radius:999px;box-shadow:0 4px 14px rgba(22,26,36,.05);
+}
+.eyebrow::before{content:"";width:.5rem;height:.5rem;border-radius:50%;background:var(--accent)}
+h1{font-size:clamp(2.1rem,4.6vw,3.35rem);line-height:1.2;margin:1rem 0;letter-spacing:-.01em}
+h1 em{font-style:normal;color:var(--brand);position:relative}
+.lead{font-size:clamp(1rem,1.35vw,1.1rem);color:var(--ink-2);max-width:34em;margin:0 0 1.8rem}
+.btn-row{display:flex;flex-wrap:wrap;gap:.85rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.45rem;
+  padding:.8rem 1.5rem;border-radius:.8rem;font-weight:600;font-size:.95rem;
+  border:1px solid transparent;transition:transform .2s,box-shadow .2s,background .2s,color .2s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 12px 26px rgba(54,87,214,.26)}
+.btn-primary:hover{background:var(--brand-dark);transform:translateY(-2px)}
+.btn-ghost{background:#fff;color:var(--brand-dark);border-color:#cfd6f5}
+.btn-ghost:hover{background:var(--brand-soft);transform:translateY(-2px)}
+.btn:focus-visible{outline:2px solid var(--brand);outline-offset:3px}
+.hero-figure{position:relative}
+.hero-figure img{border-radius:24px;box-shadow:var(--shadow);aspect-ratio:4/3;object-fit:cover}
+.hero-badge{
+  position:absolute;left:-1.2rem;bottom:1.6rem;background:#fff;border-radius:1rem;
+  padding:.85rem 1.1rem;box-shadow:var(--shadow);display:flex;gap:.7rem;align-items:center;
+  border:1px solid var(--line);
+}
+.hero-badge strong{display:block;font-size:1.15rem;color:var(--brand-dark);line-height:1.3}
+.hero-badge span{font-size:.78rem;color:var(--ink-2)}
+.hero-badge .dot{width:.7rem;height:.7rem;border-radius:50%;background:var(--accent);flex:none}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:3.2rem}
+.stat{background:#fff;border:1px solid var(--line);border-radius:1rem;padding:1.1rem 1.2rem}
+.stat b{display:block;font-size:clamp(1.4rem,2.4vw,1.9rem);color:var(--brand-dark);line-height:1.2}
+.stat span{font-size:.84rem;color:var(--ink-2)}
+/* 通用区块 */
+section{padding:4.4rem 0}
+.section-head{max-width:46rem;margin-bottom:2.4rem}
+.section-head .tag{font-size:.82rem;font-weight:700;color:var(--accent);letter-spacing:.08em;text-transform:uppercase}
+h2{font-size:clamp(1.6rem,3vw,2.2rem);line-height:1.3;margin:.4rem 0 .7rem}
+.section-head p{color:var(--ink-2);margin:0;font-size:1rem}
+/* 服务卡 */
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.6rem;
+  transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover,.card:focus-within{transform:translateY(-6px);box-shadow:var(--shadow);border-color:#c8d1f8}
+.card .ico{
+  width:2.9rem;height:2.9rem;border-radius:.85rem;display:grid;place-items:center;
+  background:var(--brand-soft);color:var(--brand-dark);font-weight:800;margin-bottom:1rem;
+}
+.card h3{font-size:1.1rem;margin:0 0 .5rem}
+.card p{margin:0;color:var(--ink-2);font-size:.94rem}
+/* 案例 */
+.case-wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:2rem;align-items:center}
+.case-wrap img{border-radius:22px;box-shadow:var(--shadow);aspect-ratio:16/11;object-fit:cover}
+.case-list{list-style:none;padding:0;margin:1.2rem 0 0;display:grid;gap:.7rem}
+.case-list li{display:flex;gap:.65rem;color:var(--ink-2);font-size:.95rem}
+.case-list li::before{content:"✓";color:var(--brand);font-weight:800}
+/* 筛选与创作流程 */
+.filters{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.8rem}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.45rem 1.05rem;
+  font-size:.88rem;color:var(--ink-2);transition:all .2s;
+}
+.chip:hover{border-color:#b9c4f4;color:var(--brand-dark)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 8px 18px rgba(54,87,214,.24)}
+.chip:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+.works{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem}
+.work{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  transition:transform .25s,box-shadow .25s;
+}
+.work:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.work img{aspect-ratio:16/10;object-fit:cover;transition:transform .5s}
+.work:hover img{transform:scale(1.05)}
+.work-body{padding:1.15rem 1.2rem 1.3rem}
+.work-body .cat{font-size:.76rem;font-weight:700;color:var(--brand);letter-spacing:.06em}
+.work-body h3{font-size:1.02rem;margin:.35rem 0 .5rem}
+.work-body p{margin:0;font-size:.9rem;color:var(--ink-2)}
+.work-foot{display:flex;align-items:center;gap:.75rem;margin-top:1rem;font-size:.85rem;color:var(--ink-2)}
+.like-btn,.fav-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.3rem .75rem;
+  display:inline-flex;align-items:center;gap:.35rem;font-size:.82rem;color:var(--ink-2);
+  transition:all .2s;
+}
+.like-btn:hover,.fav-btn:hover{border-color:#b9c4f4;color:var(--brand-dark)}
+.like-btn[data-on="1"]{background:#fff0eb;border-color:#ffc4ad;color:#c9481e}
+.fav-btn[data-on="1"]{background:var(--brand-soft);border-color:#b9c4f4;color:var(--brand-dark)}
+.like-btn:focus-visible,.fav-btn:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+/* 数据与观点 */
+.timeline{display:grid;gap:1.1rem}
+.tl-item{
+  background:#fff;border:1px solid var(--line);border-left:4px solid var(--brand);
+  border-radius:1rem;padding:1.2rem 1.4rem;display:grid;grid-template-columns:8rem 1fr;gap:1.2rem;
+}
+.tl-item time{font-weight:700;color:var(--brand-dark);font-size:.92rem}
+.tl-item h3{margin:0 0 .35rem;font-size:1.04rem}
+.tl-item p{margin:0;color:var(--ink-2);font-size:.93rem}
+/* FAQ */
+.faq{display:grid;gap:.8rem;max-width:56rem}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:1rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1.15rem 1.3rem;
+  font-weight:600;font-size:1rem;display:flex;justify-content:space-between;gap:1rem;color:var(--ink);
+}
+.faq-q:focus-visible{outline:2px solid var(--brand);outline-offset:-2px}
+.faq-q .sign{color:var(--brand);font-weight:800;transition:transform .25s;flex:none}
+.faq-q[aria-expanded="true"] .sign{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .32s ease;padding:0 1.3rem}
+.faq-a p{margin:0 0 1.15rem;color:var(--ink-2);font-size:.94rem}
+.faq-a.open{max-height:24rem}
+/* 合作/CTA */
+.cta-band{
+  background:linear-gradient(130deg,var(--brand-dark),var(--brand) 70%,#5f77f0);
+  color:#fff;border-radius:26px;padding:3rem;display:grid;grid-template-columns:1.15fr .85fr;
+  gap:2rem;align-items:center;box-shadow:0 24px 60px rgba(31,51,143,.28);
+}
+.cta-band h2{color:#fff;margin-top:0}
+.cta-band p{color:rgba(255,255,255,.86);margin-bottom:1.4rem}
+.cta-band .btn-primary{background:#fff;color:var(--brand-dark);box-shadow:none}
+.cta-band .btn-primary:hover{background:#eef1ff}
+.cta-band .btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.45)}
+.cta-band .btn-ghost:hover{background:rgba(255,255,255,.14)}
+.cta-panel{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.28);border-radius:1.1rem;padding:1.4rem}
+.cta-panel h3{margin:0 0 .8rem;font-size:1rem;color:#fff}
+.cta-panel ul{list-style:none;padding:0;margin:0;display:grid;gap:.55rem;font-size:.9rem;color:rgba(255,255,255,.9)}
+.cta-panel li{display:flex;gap:.5rem}
+.cta-panel li::before{content:"›";font-weight:800;color:#c8d3ff}
+/* 页脚 */
+footer{background:#111627;color:#c6ccde;padding:3.2rem 0 2rem;margin-top:1rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem}
+footer h4{color:#fff;font-size:.96rem;margin:0 0 .9rem}
+footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.5rem;font-size:.88rem}
+footer a:hover{color:#fff}
+.foot-about p{font-size:.88rem;line-height:1.8;max-width:26em}
+.foot-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:2.4rem;padding-top:1.2rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem;color:#8f97ae;
+}
+/* 回到顶部 & Toast */
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.2rem;width:2.85rem;height:2.85rem;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;box-shadow:0 10px 24px rgba(54,87,214,.35);
+  display:grid;place-items:center;font-size:1.05rem;opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;
+  z-index:60;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px)}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.2rem);
+  background:#161a24;color:#fff;padding:.7rem 1.2rem;border-radius:.7rem;font-size:.88rem;
+  opacity:0;transition:opacity .25s,transform .25s;z-index:80;pointer-events:none;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-grid,.case-wrap,.cta-band{grid-template-columns:1fr}
+  .cards,.works{grid-template-columns:repeat(2,1fr)}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .hero-figure{order:-1}
+  .hero-badge{left:1rem}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex;align-items:center;gap:.4rem}
+  .nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    flex-direction:column;align-items:stretch;padding:.6rem 4vw 1rem;gap:.2rem;
+    display:none;box-shadow:0 16px 30px rgba(22,26,36,.08);
+  }
+  .nav.open{display:flex}
+  .nav a{padding:.75rem .6rem}
+  .header-inner{position:relative}
+  .header-cta{display:none}
+  section{padding:3.2rem 0}
+  .hero{padding:3rem 0 2.6rem}
+  .cards,.works{grid-template-columns:1fr}
+  .tl-item{grid-template-columns:1fr;gap:.4rem}
+  .cta-band{padding:2rem 1.5rem}
+  .foot-grid{grid-template-columns:1fr}
+  .stats{grid-template-columns:repeat(2,1fr);gap:.7rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top" aria-label="短视频 品牌首页">
+      <span class="logo-mark" aria-hidden="true">短</span>
+      短视频
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#services">服务能力</a>
+      <a href="#cases">精选作品</a>
+      <a href="#process">创作流程</a>
+      <a href="#insights">行业观察</a>
+      <a href="#faq">常见问题</a>
+    </nav>
+    <a class="header-cta" href="#contact">预约沟通</a>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow">品牌短视频内容服务</span>
+        <h1>让每一条<em>短视频</em>都能被看完、被记住、被转发</h1>
+        <p class="lead">短视频从来不只是“拍下来”。从选题脚本、镜头设计到剪辑节奏与账号运营，我们用一套可复用的内容方法，帮助品牌把短视频做成稳定的获客入口，而不是一次性的流量运气。</p>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="#contact">获取短视频方案</a>
+          <a class="btn btn-ghost" href="#cases">查看精选作品</a>
+        </div>
+      </div>
+      <figure class="hero-figure" style="margin:0">
+        <img src="https://images.unsplash.com/photo-1611162617213-7d7a39e9b1d7?auto=format&fit=crop&w=1000&q=70" alt="短视频团队在拍摄现场调整手机与灯光设备" width="1000" height="750" loading="eager">
+        <figcaption class="hero-badge">
+          <span class="dot" aria-hidden="true"></span>
+          <span><strong>72 小时</strong><span>从脚本到成片快速交付</span></span>
+        </figcaption>
+      </figure>
+    </div>
+    <div class="container stats">
+      <div class="stat"><b>1200+</b><span>累计交付短视频</span></div>
+      <div class="stat"><b>3.8 倍</b><span>平均完播率提升</span></div>
+      <div class="stat"><b>46 个</b><span>深度合作品牌</span></div>
+      <div class="stat"><b>4.9 / 5</b><span>客户复购口碑评分</span></div>
+    </div>
+  </section>
+
+  <section id="services">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag">Services</span>
+        <h2>短视频全链路服务，从一句想法到持续增长</h2>
+        <p>我们把短视频拆成可管理的环节：创意有来源、脚本有结构、镜头有目的、剪辑有节奏、运营有数据。每个环节都能独立交付，也能整包协作。</p>
+      </div>
+      <div class="cards">
+        <article class="card">
+          <div class="ico" aria-hidden="true">策</div>
+          <h3>短视频内容策划</h3>
+          <p>围绕目标人群与使用场景梳理选题库，输出短视频脚本、分镜与口播文案，让创作不再靠灵感碰运气。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">拍</div>
+          <h3>短视频拍摄执行</h3>
+          <p>棚拍与实景两套方案并行，覆盖产品演示、门店探店、人物访谈与剧情段子，把控光线、构图与收音细节。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">剪</div>
+          <h3>短视频剪辑包装</h3>
+          <p>前三秒钩子、节奏卡点、字幕规范与调色统一，输出竖版、横版、方版多规格成片，一次拍摄多处复用。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">运</div>
+          <h3>短视频账号运营</h3>
+          <p>从账号定位、发布节奏到评论互动与数据复盘，搭建可持续更新的短视频运营体系，减少内容波动。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">投</div>
+          <h3>短视频营销投放</h3>
+          <p>基于自然流量反馈筛选优质素材，再进行小额测试与放量，控制短视频营销的获客成本与转化路径。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">培</div>
+          <h3>团队短视频培训</h3>
+          <p>为品牌内部市场团队提供短视频拍摄与剪辑训练营，沉淀标准作业手册，让日常更新不再依赖外部。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="cases">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag">Selected Works</span>
+        <h2>精选短视频作品</h2>
+        <p>按内容类型筛选查看不同类型的短视频案例，记录真实的内容思路与结果。</p>
+      </div>
+      <div class="filters" role="group" aria-label="按类型筛选作品">
+        <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="product" aria-pressed="false">产品演示</button>
+        <button class="chip" data-filter="story" aria-pressed="false">剧情内容</button>
+        <button class="chip" data-filter="talk" aria-pressed="false">人物访谈</button>
+        <button class="chip" data-filter="store" aria-pressed="false">门店探店</button>
+      </div>
+      <div class="works" id="works">
+        <article class="work" data-cat="product">
+          <img src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=800&q=70" alt="产品演示类短视频拍摄，桌面上的相机与灯光布置" width="800" height="500" loading="lazy">
+          <div class="work-body">
+            <span class="cat">产品演示</span>
+            <h3>小家电新品开箱短视频</h3>
+            <p>用 15 秒讲清一个使用痛点，回钩式结尾引导点击，完播率稳定在六成以上。</p>
+            <div class="work-foot">
+              <button class="like-btn" type="button" data-count="128">♡ <span>128</span></button>
+              <button class="fav-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="work" data-cat="story">
+          <img src="https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?auto=format&fit=crop&w=800&q=70" alt="剧情类短视频拍摄现场，演员与手持设备协作" width="800" height="500" loading="lazy">
+          <div class="work-body">
+            <span class="cat">剧情内容</span>
+            <h3>都市生活情境短剧</h3>
+            <p>三段式冲突结构配合字幕强化，让短视频在评论区形成话题讨论。</p>
+            <div class="work-foot">
+              <button class="like-btn" type="button" data-count="246">♡ <span>246</span></button>
+              <button class="fav-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="work" data-cat="talk">
+          <img src="https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?auto=format&fit=crop&w=800&q=70" alt="人物访谈短视频录制，受访者面对镜头表达观点" width="800" height="500" loading="lazy">
+          <div class="work-body">
+            <span class="cat">人物访谈</span>
+            <h3>创始人观点系列</h3>
+            <p>以真实观点建立专业形象，单条短视频带来持续的自然搜索与咨询。</p>
+            <div class="work-foot">
+              <button class="like-btn" type="button" data-count="97">♡ <span>97</span></button>
+              <button class="fav-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="work" data-cat="store">
+          <img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?auto=format&fit=crop&w=800&q=70" alt="门店探店类短视频拍摄，店员展示商品细节" width="800" height="500" loading="lazy">
+          <div class="work-body">
+            <span class="cat">门店探店</span>
+            <h3>街边小店探店合集</h3>
+            <p>第一视角走位加环境音保留，让短视频更有临场感与到店冲动。</p>
+            <div class="work-foot">
+              <button class="like-btn" type="button" data-count="163">♡ <span>163</span></button>
+              <button class="fav-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="work" data-cat="product">
+          <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=800&q=70" alt="服饰产品短视频拍摄，模特展示面料与版型细节" width="800" height="500" loading="lazy">
+          <div class="work-body">
+            <span class="cat">产品演示</span>
+            <h3>服饰上新短视频组</h3>
+            <p>一次拍摄拆出九条短视频，覆盖不同卖点与人群标签，降低单条成本。</p>
+            <div class="work-foot">
+              <button class="like-btn" type="button" data-count="205">♡ <span>205</span></button>
+              <button class="fav-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="work" data-cat="talk">
+          <img src="https://images.unsplash.com/photo-1542744173-8e7e53415bb0?auto=format&fit=crop&w=800&q=70" alt="办公场景人物访谈短视频拍摄，讲解者配合演示屏幕" width="800" height="500" loading="lazy">
+          <div class="work-body">
+            <span class="cat">人物访谈</span>
+            <h3>行业知识口播短视频</h3>
+            <p>以问答结构输出实用信息，配合关键词字幕，短视频长尾搜索表现良好。</p>
+            <div class="work-foot">
+              <button class="like-btn" type="button" data-count="141">♡ <span>141</span></button>
+              <button class="fav-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="container case-wrap">
+      <figure style="margin:0">
+        <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=1000&q=70" alt="后期剪辑工作台，屏幕上排列短视频时间线与素材轨道" width="1000" height="700" loading="lazy">
+      </figure>
+      <div>
+        <span class="tag" style="color:var(--accent);font-size:.82rem;font-weight:700;letter-spacing:.08em">Why Us</span>
+        <h2>短视频做得久，靠的是方法而不是灵感</h2>
+        <p style="color:var(--ink-2)">我们见过太多账号因为思路不清而反复归零。真正稳定的短视频产出，需要一套可检验的内容流程：先定义受众的停留理由，再决定镜头与话术，最后用数据回收经验。</p>
+        <ul class="case-list">
+          <li>选题库按月更新，避免临时抱佛脚式的短视频赶工</li>
+          <li>每条短视频都带有明确的观看目标与行动引导</li>
+          <li>拍摄与剪辑使用统一模板，品牌视觉长期一致</li>
+          <li>数据复盘只看三个指标：完播、互动、有效咨询</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="process">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag">Process</span>
+        <h2>短视频创作与发布流程</h2>
+        <p>从需求对接到内容上线，每一步都有确认节点，减少返工与沟通成本。</p>
+      </div>
+      <div class="timeline">
+        <div class="tl-item">
+          <time>第 1 步</time>
+          <div>
+            <h3>需求梳理与内容定位</h3>
+            <p>明确短视频的目标人群、发布平台与转化动作，确认账号现状与内容边界，形成一页式内容策略。</p>
+          </div>
+        </div>
+        <div class="tl-item">
+          <time>第 2 步</time>
+          <div>
+            <h3>脚本与分镜确认</h3>
+            <p>输出可直接拍摄的短视频脚本，包含开场钩子、信息节奏与结尾引导，客户确认后再进入拍摄。</p>
+          </div>
+        </div>
+        <div class="tl-item">
+          <time>第 3 步</time>
+          <div>
+            <h3>集中拍摄与素材归档</h3>
+            <p>按分镜表分批拍摄，现场核对关键镜头，素材当天备份归档，保证后续二次剪辑的可用性。</p>
+          </div>
+        </div>
+        <div class="tl-item">
+          <time>第 4 步</time>
+          <div>
+            <h3>剪辑包装与多版本输出</h3>
+            <p>完成粗剪、精剪与字幕包装，同步输出竖版与横版，适配不同短视频平台的展示规范。</p>
+          </div>
+        </div>
+        <div class="tl-item">
+          <time>第 5 步</time>
+          <div>
+            <h3>发布与数据复盘</h3>
+            <p>按计划发布并跟踪数据表现，48 小时内给出复盘建议，把有效的短视频结构沉淀为模板。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="insights">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag">Insights</span>
+        <h2>短视频行业观察</h2>
+        <p>关于内容节奏、平台变化与制作效率的一些记录，供内容团队参考。</p>
+      </div>
+      <div class="cards">
+        <article class="card">
+          <div class="ico" aria-hidden="true">01</div>
+          <h3>前三秒决定短视频的生死</h3>
+          <p>观众滑动速度越来越快，短视频开场需要用具体画面或一句直白的问题抓住注意力，而不是先做品牌铺垫。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">02</div>
+          <h3>短视频的“信息密度”比画质更重要</h3>
+          <p>清晰的信息层次与恰当的字幕节奏，往往比昂贵的器材更能提高完播率，手机拍摄同样可以做出好内容。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">03</div>
+          <h3>一条短视频应该只讲一件事</h3>
+          <p>把多个卖点塞进同一条短视频，观众反而记不住。拆分主题、批量产出，是提升内容效率的常见做法。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">04</div>
+          <h3>短视频素材要按模块管理</h3>
+          <p>把开场、演示、对比、结尾等镜头按模块命名归档，后续复用与二次剪辑的效率会显著提升。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">05</div>
+          <h3>评论区是短视频的第二条内容线</h3>
+          <p>稳定的评论回复与选题回应，会让短视频获得更长的推荐周期，也让观众感到账号是活的。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">06</div>
+          <h3>短视频营销要算单条成本</h3>
+          <p>把拍摄、剪辑与发布成本摊到每条短视频上，再对照有效咨询量，才能判断内容投入是否值得持续。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag">FAQ</span>
+        <h2>关于短视频服务的常见问题</h2>
+        <p>以下是客户在合作前最常提出的疑问，点击即可展开查看。</p>
+      </div>
+      <div class="faq">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">一条短视频的制作周期需要多久？<span class="sign" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>常规产品类短视频从脚本确认到成片交付约 3 至 5 个工作日；剧情类短视频因涉及演员与场景协调，通常需要 7 个工作日左右。紧急项目可安排加急排期。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">只有手机设备，也能做短视频吗？<span class="sign" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>可以。短视频的核心是内容结构与节奏，手机配合基础补光与领夹麦克风即可完成大多数场景。我们会根据设备情况调整分镜方案，优先保证画面干净、收音清晰。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">短视频脚本由谁提供？<span class="sign" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>由我们负责撰写并提供确认稿。品牌方只需提供产品资料、目标人群与希望强调的卖点，我们会在脚本中给出可视化描述与镜头提示，方便拍摄当天执行。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">合作模式是单条外包还是按月打包？<span class="sign" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>两种都支持。单条外包适合测试内容方向；按月打包适合需要稳定更新的账号。月度合作会包含选题会、批量拍摄与数据复盘，整体成本更可控。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">短视频拍摄是否需要品牌方现场配合？<span class="sign" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>建议安排一位对接人到场，负责确认产品细节与出镜人物。若实在无法到场，可改为线上全程监看拍摄过程，关键镜头拍摄后即时确认。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="container">
+      <div class="cta-band">
+        <div>
+          <h2>准备好让短视频开始为品牌工作了吗？</h2>
+          <p>告诉我们你的行业、目标人群与现有账号情况，我们会在两个工作日内反馈一份短视频内容方向建议，包含选题示例与拍摄预算区间。</p>
+          <div class="btn-row">
+            <a class="btn btn-primary" href="mailto:hello@shortvideo.example">发送需求邮件</a>
+            <button class="btn btn-ghost" type="button" id="copyLink">复制本页链接</button>
+          </div>
+        </div>
+        <div class="cta-panel">
+          <h3>我们会问到的问题</h3>
+          <ul>
+            <li>目前发布短视频的主要平台有哪些</li>
+            <li>最希望通过短视频解决获客还是品牌认知</li>
+            <li>每月可投入的拍摄时间与内容数量</li>
+            <li>是否已有内部拍摄团队或现有素材库</li>
+            <li>期望的短视频成片风格与参考账号</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="container">
+    <div class="foot-grid">
+      <div class="foot-about">
+        <h4>短视频</h4>
+        <p>品牌短视频内容创作与运营服务方，专注短视频策划、拍摄、剪辑与账号运营，帮助品牌建立可持续的内容资产。</p>
+      </div>
+      <div>
+        <h4>服务</h4>
+        <ul>
+          <li><a href="#services">短视频策划脚本</a></li>
+          <li><a href="#services">短视频拍摄剪辑</a></li>
+          <li><a href="#services">短视频账号运营</a></li>
+          <li><a href="#services">短视频营销投放</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>了解</h4>
+        <ul>
+          <li><a href="#cases">精选短视频作品</a></li>
+          <li><a href="#process">短视频创作流程</a></li>
+          <li><a href="#insights">短视频行业观察</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系</h4>
+        <ul>
+          <li><a href="mailto:hello@shortvideo.example">hello@shortvideo.example</a></li>
+          <li>工作时间 09:00 – 18:30</li>
+          <li>支持线上沟通与到店拍摄</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 短视频 内容工作室 · 保留所有权利</span>
+      <span>本页内容为品牌短视频服务介绍</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部" type="button">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"短视频",
+  "description":"品牌短视频内容创作与运营服务，涵盖短视频策划、拍摄、剪辑、账号运营与营销投放。",
+  "url":"https://shortvideo.example/",
+  "email":"hello@shortvideo.example",
+  "sameAs":["https://shortvideo.example/"],
+  "areaServed":"CN",
+  "knowsAbout":["短视频策划","短视频拍摄","短视频剪辑","短视频运营","短视频营销"]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"短视频",
+  "url":"https://shortvideo.example/",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://shortvideo.example/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script>
+(function(){
+  var navToggle=document.getElementById('navToggle');
+  var nav=document.getElementById('mainNav');
+  navToggle.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+    navToggle.textContent=open?'✕ 关闭':'☰ 菜单';
+  });
+  nav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'){
+      nav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent='☰ 菜单';
+    }
+  });
+
+  /* 筛选 */
+  var chips=document.querySelectorAll('.chip');
+  var works=document.querySelectorAll('#works .work');
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.setAttribute('aria-pressed','false');});
+      chip.setAttribute('aria-pressed','true');
+      var f=chip.getAttribute('data-filter');
+      works.forEach(function(w){
+        var show=(f==='all'||w.getAttribute('data-cat')===f);
+        w.style.display=show?'':'none';
+      });
+    });
+  });
+
+  /* 点赞与收藏 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var base=parseInt(btn.getAttribute('data-count'),10);
+      var on=btn.getAttribute('data-on')==='1';
+      var num=on?base:base+1;
+      btn.setAttribute('data-on',on?'0':'1');
+      btn.innerHTML=(on?'♡ ':'♥ ')+'<span>'+num+'</span>';
+      btn.setAttribute('aria-label',on?'点赞':'已点赞');
+    });
+  });
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var on=btn.getAttribute('data-on')==='1';
+      btn.setAttribute('data-on',on?'0':'1');
+      btn.textContent=on?'☆ 收藏':'★ 已收藏';
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click',function(){
+      var panel=q.nextElementSibling;
+      var open=q.getAttribute('aria-expanded')==='true';
+      q.setAttribute('aria-expanded',open?'false':'true');
+      panel.classList.toggle('open',!open);
+    });
+  });
+
+  /* Toast */
+  var toast=document.getElementById('toast');
+  var timer=null;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(timer);
+    timer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click',function(){
+    var url=location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('页面链接已复制，可直接分享短视频方案');
+      },function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    }else{
+      var ta=document.createElement('textarea');
+      ta.value=url;document.body.appendChild(ta);ta.select();
+      try{document.execCommand('copy');showToast('页面链接已复制');}
+      catch(e){showToast('复制失败，请手动复制地址栏链接');}
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 回到顶部 */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    toTop.classList.toggle('show',window.scrollY>520);
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
